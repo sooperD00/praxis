@@ -55,7 +55,7 @@ What we turned down for now:
 
 - The finished page slides out without passing over the stock.
 - One tray spot is enough: nic empties yesterday's page before it sets the next one.
-- Common letters go next to the tray. Rare ones go in the far corner. Chinese typists arranged their trays of type this way, with characters that go together side by side, and [typed about three times faster](https://www.buzzfeednews.com/article/carolineodonovan/how-this-decades-old-technology-ushered-in-predictive-text).
+- Common letters go next to the tray. Rare ones go in the far corner. Chinese typists did something similar with their trays of type: they put characters that go together side by side, and [typed about three times faster](https://www.buzzfeednews.com/article/carolineodonovan/how-this-decades-old-technology-ushered-in-predictive-text).
 
 ### 5. The frame is sized for the largest page, once
 
