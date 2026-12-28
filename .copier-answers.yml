@@ -1,0 +1,7 @@
+# Written by copier; `copier update` reads it. Don't edit by hand.
+_commit: v0.2.0
+_src_path: https://github.com/sooperD00/quikstart.git
+description: A garage press for small-run books, and nic, the robot that sets the
+    type overnight.
+project_name: praxis
+visibility: public

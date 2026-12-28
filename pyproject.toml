@@ -1,0 +1,45 @@
+[project]
+name = "praxis"
+version = "0.1.0"
+description = "A garage press for small-run books, and nic, the robot that sets the type overnight."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+praxis = "praxis:main"
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 88  # keep in sync with max_line_length in .editorconfig
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors, including E501 line too long
+    "F",    # Pyflakes: unused imports, undefined names
+    "UP",   # pyupgrade: modern syntax for your Python version
+    "B",    # flake8-bugbear: likely bugs
+    "SIM",  # flake8-simplify: simpler equivalents
+    "I",    # isort: import order
+]
+
+[tool.ruff.format]
+line-ending = "lf"
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[tool.pytest]
+testpaths = ["tests"]
+addopts = ["-ra"]
