@@ -18,6 +18,8 @@ The ink is [pigment in burnt plate oil](https://imcclains.com/catalog/ink/docume
 - [ ] Keep the can somewhere cool, out of the sun
 ```
 
+**Raining, or too late to dry them?** Do what the maker says: soak them with water and seal them in the metal can right away.
+
 Ask the local garbage company or hazardous-waste site how to get rid of the full can. (Steps from the [NFPA](https://bloomingtonmn.gov/sites/default/files/2024-06/Oily%20Rags%20Safety%20Tips.pdf) and the [Massachusetts fire service](https://www.mass.gov/info-details/disposing-of-oily-rags).)
 
 Printed sheets hang apart to dry, never in a stack.

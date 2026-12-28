@@ -9,12 +9,12 @@ Used by: `type/`, `src/praxis/pages_and_blocks.py`.
 | Word | Means | Here |
 |---|---|---|
 | **Sort** | One piece of type, with one character on it | One printed block |
-| **Nick** | A groove in a sort's side that shows which way up it goes | The off-center peg does this job. It's also where nic's name comes from |
+| **Nick** | A groove in a sort's side that shows which way up it goes | The off-center peg does this job |
 | **Relief printing** | Ink sits on the raised parts, and the paper touches only those | Letterpress, woodcut and linocut are all relief |
 | **Letterpress** | Relief printing from type | What praxis does |
 | **Type-high** | The standard height of type. In the US, 0.918 inch | praxis doesn't need it unless its letters go in someone else's press |
 | **Set** | To put type in order for a page | nic's second job of the night |
-| **Distribute** | To put type back in storage after printing | nic's first job, and the one that sank a lot of early machines |
+| **Distribute** | To put type back in storage after printing | nic's first job of the night. The early typesetting machines found it hard too |
 | **Fixed-width** | Every character takes the same space, as on a typewriter | Why the page is a grid |
 
 ## Paper
